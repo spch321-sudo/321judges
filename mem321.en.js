@@ -58,11 +58,11 @@ const MEM_BANK = {
   19: { ask: ["After people saw this deed, what did they say should be done now?", 30, 30], cloze: ["Consider", "counsel"],
        keys: [["No king", "In those days there was no king in Israel; a Levite went to bring back his concubine, who had left him", "19:1–9"], ["Lodging", "The sun went down and they entered Gibeah, but no one took them into his house to stay", "19:10–21"], ["Consider", "Consider it, take counsel, and speak", "19:22–30"]],
        pic: "A small town at night: two weary people sit in the street, and every door is shut; far off there is one lamp, glowing faintly." },
-  20: { ask: ["When the children of Israel asked Yahweh, what does this verse say was there in those days?", 27, 27], cloze: ["yet again go out", "cease"],
+  20: { ask: ["When the children of Israel asked whether to go out again against Benjamin, how did Yahweh answer?", 27, 28], cloze: ["yet again go out", "cease"],
        keys: [["Gather", "All Israel, as one man, gathered before Yahweh at Mizpah", "20:1–11"], ["Ask", "The children of Israel went up to Bethel and asked counsel of God: Who shall go up first?", "20:12–18"], ["Weep", "The children of Israel sat before Yahweh and wept, fasted that day, and offered burnt offerings and peace offerings", "20:19–28"]],
        pic: "A crowd sits before the tent, facing the ark of the covenant; some have their heads bowed, some have their hands raised. The curtain of the tent stirs a little, as if a wind were passing through." },
   21: { ask: ["In those days there was no king in Israel. What did everyone do?", 25, 25], cloze: ["no king", "right in his own eyes"],
-       keys: [["Grieved", "The children of Israel grieved for Benjamin their brother and said: There is one tribe cut off from Israel today", "21:1–7"], ["Swear", "The children of Israel had sworn: Cursed is he who gives a wife to Benjamin", "21:8–24"], ["No king", "In those days there was no king in Israel; everyone did that which was right in his own eyes", "21:25"]],
+       keys: [["Grieved", "The children of Israel grieved for Benjamin their brother and said: There is one tribe cut off from Israel today", "21:1–7"], ["Swear", "The children of Israel had sworn: Cursed is he who gives a wife to Benjamin", "21:1, 8–24"], ["No king", "In those days there was no king in Israel; everyone did that which was right in his own eyes", "21:25"]],
        pic: "A desolate field and a throne whose seat is empty; everyone walks off in his own direction, and only one lamp in the distance shines up toward the sky." }
 };
 const MEM_TIPS = [
